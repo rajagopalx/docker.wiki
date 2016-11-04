@@ -9,6 +9,17 @@ In Pre 2000, only Single Application runs on a Physical Server. opex and capex c
 
 Then Virtualization comes into our world :)
 
+![](https://dl.dropboxusercontent.com/s/jqfa58xlgbju92f/Trational%20vs%20Virtual.jpg?dl=0)
+
+### The Bad Parts
+
+* Heavy usage of CPU, RAM
+* Portability
+* OS License
+
+## What about Containerization ?
+
+![](https://dl.dropboxusercontent.com/s/jnalmtcs3w8u6so/virtual%20vs%20container.jpg?dl=0)
 
 ## Long Story in short !!!
 
